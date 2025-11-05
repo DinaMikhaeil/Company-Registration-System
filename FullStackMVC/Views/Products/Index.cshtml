@@ -1,0 +1,56 @@
+﻿@model List<ProductDto>
+@{
+    ViewData["Title"] = "Products";
+    var apiBase = ViewData["ApiBaseUrl"] as string ?? "";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h2 class="fw-bold text-primary">Products</h2>
+    <div>
+        <a class="btn btn-outline-primary me-2" href="/Products/Create">
+            <i class="fa fa-plus"></i> Add Product
+        </a>
+        <a class="btn btn-success me-2" href="/Products/ExportPdf">
+            <i class="fa fa-file-pdf"></i> Export PDF
+        </a>
+        <a class="btn btn-outline-danger" href="/Auth/Login">
+            <i class="fa fa-user"></i> Logout
+        </a>
+    </div>
+</div>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info text-center">No products yet. Add one!</div>
+}
+else
+{
+    <div class="row g-4">
+        @foreach (var p in Model)
+        {
+            var img = string.IsNullOrEmpty(p.ImageFileName)
+            ? "/images/placeholder.png"
+            : $"{apiBase}/images/{p.ImageFileName}";
+
+            <div class="col-md-4">
+                <div class="card shadow-sm border-0 rounded-4 overflow-hidden">
+                    <img src="@img" class="card-img-top" style="height: 220px; object-fit: cover;" alt="@p.Name" />
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h5 class="fw-bold mb-0 text-dark">@p.Name</h5>
+                            <span class="badge bg-primary fs-6">@p.Price.ToString("C")</span>
+                        </div>
+                        <p class="text-muted mt-1 mb-2">@p.Category</p>
+                        <p class="text-secondary small mb-3">Code: @p.ProductCode</p>
+
+                        <form asp-action="Delete" method="post" asp-route-id="@p.Id" onsubmit="return confirm('Are you sure you want to delete this product?');">
+                            <button type="submit" class="btn btn-danger w-100">
+                                <i class="fa fa-trash"></i> Delete
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+}

@@ -1,0 +1,28 @@
+body {
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+.navbar-brand {
+    color: #0d6efd;
+}
+
+.card-product {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(13, 110, 253, 0.06);
+}
+
+.product-img {
+    height: 160px;
+    object-fit: cover;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+.price-badge {
+    background: linear-gradient(90deg,#0d6efd,#6610f2);
+    color: white;
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-weight: 600;
+}

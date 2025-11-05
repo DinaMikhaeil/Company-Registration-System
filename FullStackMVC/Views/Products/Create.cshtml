@@ -1,0 +1,65 @@
+﻿@model ProductCreateViewModel
+@{
+    ViewData["Title"] = "Add Product";
+}
+
+<h2>Add Product</h2>
+
+<form asp-action="Create" method="post" enctype="multipart/form-data" class="card p-4 shadow-sm">
+    <div class="row">
+        <div class="col-md-6">
+            <label class="form-label">Name</label>
+            <input asp-for="Name" class="form-control" />
+            <span asp-validation-for="Name" class="text-danger"></span>
+        </div>
+        <div class="col-md-6">
+            <label class="form-label">Category</label>
+            <input asp-for="Category" class="form-control" />
+            <span asp-validation-for="Category" class="text-danger"></span>
+        </div>
+        <div class="col-md-4 mt-3">
+            <label class="form-label">Price</label>
+            <input asp-for="Price" class="form-control" />
+            <span asp-validation-for="Price" class="text-danger"></span>
+        </div>
+        <div class="col-md-4 mt-3">
+            <label class="form-label">Minimum Quantity</label>
+            <input asp-for="MinimumQuantity" class="form-control" />
+            <span asp-validation-for="MinimumQuantity" class="text-danger"></span>
+        </div>
+        <div class="col-md-4 mt-3">
+            <label class="form-label">Discount Rate (%)</label>
+            <input asp-for="DiscountRate" class="form-control" />
+        </div>
+
+        <div class="col-md-6 mt-3">
+            <label class="form-label">Image</label>
+            <input asp-for="Image" type="file" accept="image/*" class="form-control" id="imageInput" />
+        </div>
+
+        <div class="col-md-6 mt-3">
+            <label class="form-label">Preview</label>
+            <div class="border rounded p-2" style="height:160px; display:flex; align-items:center; justify-content:center;">
+                <img id="preview" src="/images/placeholder.png" style="max-height:150px; max-width:100%;" />
+            </div>
+        </div>
+    </div>
+
+    <div class="mt-4">
+        <button class="btn btn-primary"><i class="fa fa-save"></i> Save</button>
+        <a class="btn btn-secondary" href="/Products">Cancel</a>
+    </div>
+</form>
+
+@section Scripts {
+    <script>
+        const input = document.getElementById('imageInput');
+        const preview = document.getElementById('preview');
+        input?.addEventListener('change', e => {
+            const file = e.target.files?.[0];
+            if (!file) return;
+            const url = URL.createObjectURL(file);
+            preview.src = url;
+        });
+    </script>
+}

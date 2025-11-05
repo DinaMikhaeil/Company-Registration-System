@@ -1,0 +1,49 @@
+{
+  "Files": [
+    {
+      "Id": "I:\\DMM\\FullStackAssignment\\FullStackAssignment\\wwwroot\\images\\80107b74-283c-4a11-bbda-58d92a3b319a.jpg",
+      "PackagePath": "staticwebassets\\images\\80107b74-283c-4a11-bbda-58d92a3b319a.jpg"
+    },
+    {
+      "Id": "I:\\DMM\\FullStackAssignment\\FullStackAssignment\\wwwroot\\images\\ccd301c2-004e-4ac9-8d62-ab7bc2f3faa9.jpg",
+      "PackagePath": "staticwebassets\\images\\ccd301c2-004e-4ac9-8d62-ab7bc2f3faa9.jpg"
+    },
+    {
+      "Id": "I:\\DMM\\FullStackAssignment\\FullStackAssignment\\wwwroot\\images\\d78aa26c-cdbf-4821-949d-e1e680bb54fe.jpg",
+      "PackagePath": "staticwebassets\\images\\d78aa26c-cdbf-4821-949d-e1e680bb54fe.jpg"
+    },
+    {
+      "Id": "I:\\DMM\\FullStackAssignment\\FullStackAssignment\\wwwroot\\images\\eb0e0248-80d8-4572-b4a0-45e84942edab.jpg",
+      "PackagePath": "staticwebassets\\images\\eb0e0248-80d8-4572-b4a0-45e84942edab.jpg"
+    },
+    {
+      "Id": "I:\\DMM\\FullStackAssignment\\FullStackAssignment\\wwwroot\\reports\\Products_Report_20251006225046.pdf",
+      "PackagePath": "staticwebassets\\reports\\Products_Report_20251006225046.pdf"
+    },
+    {
+      "Id": "I:\\DMM\\FullStackAssignment\\FullStackAssignment\\wwwroot\\reports\\Products_Report_20251006235732.pdf",
+      "PackagePath": "staticwebassets\\reports\\Products_Report_20251006235732.pdf"
+    },
+    {
+      "Id": "I:\\DMM\\FullStackAssignment\\FullStackAssignment\\wwwroot\\reports\\Products_Report_20251007011032.pdf",
+      "PackagePath": "staticwebassets\\reports\\Products_Report_20251007011032.pdf"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.FullStackAssignment.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.FullStackAssignment.props",
+      "PackagePath": "build\\FullStackAssignment.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.FullStackAssignment.props",
+      "PackagePath": "buildMultiTargeting\\FullStackAssignment.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.FullStackAssignment.props",
+      "PackagePath": "buildTransitive\\FullStackAssignment.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
